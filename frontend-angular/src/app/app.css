@@ -1,6 +1,7 @@
 .header {
   width: 100%;
-  background: #1c1c1c;
+  background: linear-gradient(90deg, #1E0720, #2A0A2E);
+  border-bottom: 1px solid rgba(168, 220, 60, 0.25);
   position: sticky;
   top: 0;
   left: 0;
@@ -8,7 +9,7 @@
 }
 
 .btn-menu {
-  color: #fff;
+  color: #A8DC3C;
   font-size: 25px;
   cursor: pointer;
   position: relative;
@@ -39,7 +40,8 @@
 .cont-menu {
   width: 100%;
   max-width: 250px;
-  background: #1c1c1c;
+  background: #2A0A2E;
+  box-shadow: 4px 0 24px rgba(0, 0, 0, 0.35);
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -63,22 +65,23 @@
   display: block;
   text-decoration: none;
   padding: 20px;
-  color: #c7c7c7;
+  color: rgba(244, 251, 232, 0.75);
   border-left: 5px solid transparent;
   transition: all 400ms ease;
 }
 
 .cont-menu nav a:hover,
 .cont-menu nav a.activo {
-  border-left-color: #c7c7c7;
-  background: #2f2f2f;
+  border-left-color: #A8DC3C;
+  background: rgba(168, 220, 60, 0.12);
+  color: #F4FBE8;
 }
 
 .cont-menu label {
   position: absolute;
   right: 5px;
   top: 10px;
-  color: #fff;
+  color: #F4FBE8;
   cursor: pointer;
   font-size: 18px;
 }
@@ -89,17 +92,17 @@
   gap: 10px;
   padding: 24px 20px;
   text-decoration: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(244, 251, 232, 0.12);
   margin-bottom: 10px;
 }
 
 .menu-brand__icon {
-  color: #e8871e;
+  color: #A8DC3C;
   font-size: 20px;
 }
 
 .menu-brand__text {
-  color: #ffffff;
+  color: #F4FBE8;
   font-size: 18px;
   font-weight: 800;
   letter-spacing: 0.5px;
@@ -109,3 +112,8 @@
   margin-top: auto;
 }
 
+.menu-brand__logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
