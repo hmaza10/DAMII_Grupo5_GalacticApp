@@ -12,26 +12,28 @@
   flex-shrink: 0;
   margin-right: 1rem;
   font-size: 1.45rem;
-  background: rgba(0, 0, 0, 0.05);
+  background: rgba(95, 158, 11, 0.12);
+  color: #5F9E0B !important;
 }
 
 .card {
-  border-radius: 14px;
+  border-radius: 16px;
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
 
 .card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+  box-shadow: 0 0.75rem 1.5rem rgba(42, 10, 46, 0.14) !important;
 }
 
 .card-header {
-  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid #E6DEEB;
   padding: 1rem 1.25rem;
 }
 
 .card-header h2 {
   letter-spacing: -0.02em;
+  color: #2A0A2E;
 }
 
 .table th {
@@ -47,7 +49,7 @@
 
 .table td:first-child {
   font-weight: 700;
-  color: #1f2d3d;
+  color: #2A0A2E;
 }
 
 .badge {
@@ -57,20 +59,22 @@
 }
 
 .list-group-item {
-  border-color: rgba(0, 0, 0, 0.08);
+  border-color: #E6DEEB;
   padding: 0.9rem 1.25rem;
   font-weight: 600;
+  color: #2A0A2E;
   transition: background-color 0.15s ease, padding-left 0.15s ease;
 }
 
 .list-group-item:hover {
-  background: #f5f8ff;
+  background: rgba(168, 220, 60, 0.14);
   padding-left: 1.45rem;
 }
 
 .list-group-item i {
   width: 1.2rem;
   text-align: center;
+  color: #5F9E0B !important;
 }
 
 .spinner-border {

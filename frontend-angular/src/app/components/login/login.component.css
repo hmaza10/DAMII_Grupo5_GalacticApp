@@ -1,13 +1,14 @@
-
 :host {
-  --color-navy: #1f2d3d;
-  --color-navy-2: #2c3e50;
-  --color-accent: #e8871e;
-  --color-accent-hover: #d97a12;
+  --color-bg: #2A0A2E;
+  --color-bg-dark: #1E0720;
+  --color-bg-soft: #3A1340;
+  --color-accent: #A8DC3C;
+  --color-accent-dark: #5F9E0B;
+  --color-accent-text: #1E0720;
   --color-card: #ffffff;
-  --color-text: #222b35;
-  --color-text-muted: #6b7280;
-  --color-border: #dfe3e8;
+  --color-text: #2A1530;
+  --color-text-muted: #6f6277;
+  --color-border: #E6DEEB;
   --color-error-bg: #fdecea;
   --color-error-text: #c0392b;
   --color-error-border: #f2b8b0;
@@ -27,13 +28,15 @@ body {
   font-family: 'Inter', Arial, sans-serif;
 }
 
-
+/* ---------- Panel izquierdo ---------- */
 .login-left {
   flex: 1.1;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(160deg, #142029 0%, var(--color-navy) 45%, var(--color-navy-2) 100%);
-  color: #ffffff;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(168, 220, 60, 0.16), transparent 45%),
+    linear-gradient(160deg, var(--color-bg-dark) 0%, var(--color-bg) 50%, var(--color-bg-soft) 100%);
+  color: #F4FBE8;
   padding: 60px 64px;
   display: flex;
   flex-direction: column;
@@ -46,6 +49,7 @@ body {
   letter-spacing: 0.5px;
   margin: 0 0 10px;
   line-height: 1.15;
+  color: #F4FBE8;
 }
 
 .login-left__subtitle {
@@ -57,7 +61,7 @@ body {
 
 .login-left__desc {
   font-size: 15px;
-  color: #c6d0da;
+  color: rgba(244, 251, 232, 0.75);
   max-width: 480px;
   line-height: 1.6;
   margin: 0 0 36px;
@@ -75,8 +79,8 @@ body {
   align-items: center;
   gap: 10px;
   background-color: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
   padding: 12px 16px;
   font-size: 14px;
   font-weight: 500;
@@ -87,8 +91,8 @@ body {
   height: 20px;
   flex-shrink: 0;
   border-radius: 50%;
-  background-color: var(--color-accent);
-  color: #ffffff;
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
+  color: var(--color-accent-text);
   font-size: 11px;
   display: flex;
   align-items: center;
@@ -101,18 +105,19 @@ body {
   left: -10px;
   font-size: 110px;
   font-weight: 800;
-  color: rgba(255, 255, 255, 0.045);
+  color: rgba(168, 220, 60, 0.06);
   white-space: nowrap;
   pointer-events: none;
   user-select: none;
 }
 
+/* ---------- Panel derecho ---------- */
 .login-right {
   flex: 0.9;
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: #f3f4f6;
+  background-color: #F6F3F8;
   padding: 40px 24px;
 }
 
@@ -120,29 +125,26 @@ body {
   width: 100%;
   max-width: 380px;
   background-color: var(--color-card);
-  border-radius: 12px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  border-radius: 16px;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 12px 32px rgba(42, 10, 46, 0.14);
   padding: 36px 32px 24px;
 }
 
-.login-card__avatar {
-  width: 64px;
-  height: 64px;
+.login-card__logo {
+  display: block;
+  width: 96px;
+  height: 96px;
   margin: 0 auto 16px;
   border-radius: 50%;
-  border: 2px solid var(--color-navy);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 26px;
-  color: var(--color-navy);
+  box-shadow: 0 6px 18px rgba(42, 10, 46, 0.25);
 }
 
 .login-card__title {
   text-align: center;
   font-size: 22px;
   font-weight: 700;
-  color: var(--color-text);
+  color: var(--color-bg);
   margin: 0 0 4px;
 }
 
@@ -157,7 +159,7 @@ body {
   background-color: var(--color-error-bg);
   border: 1px solid var(--color-error-border);
   color: var(--color-error-text);
-  border-radius: 6px;
+  border-radius: 8px;
   font-size: 13.5px;
   padding: 10px 12px;
   margin-bottom: 16px;
@@ -179,7 +181,7 @@ body {
   display: flex;
   align-items: center;
   border: 1px solid var(--color-border);
-  border-radius: 6px;
+  border-radius: 10px;
   padding: 0 12px;
   background-color: #ffffff;
 }
@@ -200,8 +202,8 @@ body {
 }
 
 .input-with-icon:focus-within {
-  border-color: var(--color-accent);
-  box-shadow: 0 0 0 2px rgba(232, 135, 30, 0.15);
+  border-color: var(--color-accent-dark);
+  box-shadow: 0 0 0 3px rgba(95, 158, 11, 0.2);
 }
 
 .toggle-clave {
@@ -221,17 +223,17 @@ body {
   width: 100%;
   padding: 12px 0;
   border: none;
-  border-radius: 6px;
-  background-color: var(--color-accent);
-  color: #ffffff;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
+  color: var(--color-accent-text);
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
   margin-top: 4px;
 }
 
 .btn-login:hover:not(:disabled) {
-  background-color: var(--color-accent-hover);
+  filter: brightness(1.06);
 }
 
 .btn-login:disabled {
@@ -243,8 +245,8 @@ body {
   display: inline-block;
   width: 14px;
   height: 14px;
-  border: 2px solid rgba(255, 255, 255, 0.5);
-  border-top-color: #ffffff;
+  border: 2px solid rgba(30, 7, 32, 0.35);
+  border-top-color: var(--color-accent-text);
   border-radius: 50%;
   margin-right: 8px;
   vertical-align: middle;
@@ -256,7 +258,6 @@ body {
     transform: rotate(360deg);
   }
 }
-
 
 .login-card__footer {
   text-align: center;
